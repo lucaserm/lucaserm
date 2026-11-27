@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Lucas Macedo</h1>
   <h3>Senior Software Engineer · Backend & Distributed Systems · Java, Spring Boot, Go</h3>
-  <p>Based in London 🇬🇧 · Open to remote and international roles · Co-founder of ComedyHub</p>
+  <p>Based in London 🇬🇧 · Dev-logic · Co-founder of ComedyHub</p>
   <span>
     <a href="https://linkedin.com/in/lucaserm" target="_blank"><img height="28" src="https://img.shields.io/badge/LinkedIn-ff0043?style=for-the-badge&logo=linkedin&logoColor=white"></a>
     <a href="mailto:lucasedumacedo@gmail.com" target="_blank"><img height="28" src="https://img.shields.io/badge/Email-ff0043?style=for-the-badge&logo=gmail&logoColor=white"></a>
@@ -17,7 +17,7 @@ I build and run backend systems in production: APIs, async messaging, caching an
 - Co-founded **ComedyHub**, a social platform with **10,000+ registered users, 10M+ views and 1.5M+ likes**, built on PostgreSQL, Redis, RabbitMQ and WebSockets.
 - 3+ years building backend services for government and enterprise systems (Java, Spring Boot, Docker, MS SQL Server).
 - Worked remotely with a US-based team in English (Rust services, React Native).
-- English: EF SET (C2 Proficient).
+- Worked hybrid with a UK-based team in English (C# + VBScript).
 
 ## Selected projects
 
@@ -27,8 +27,6 @@ I build and run backend systems in production: APIs, async messaging, caching an
 | **proxyit** | API gateway for third-party APIs. Retry, timeout, cache and circuit-breaker policies, encrypted write-only upstream secrets, redacted request logs, team workspaces | Go, PostgreSQL (sqlc, goose), Redis, Stripe billing, React, TanStack Router/Query, Tailwind, Docker |
 | **Delivery Tracking Platform** | 4 microservices with event-driven communication, service discovery and CI/CD | Java 24, Spring Boot 3.5, Spring Cloud, Kafka, Resilience4j, PostgreSQL, Docker, GitHub Actions |
 | **Security monitoring system (rewrite)** | Rebuilding my 2022 capstone project from scratch with what I know today | Go, JWT, Docker, SQL migrations |
-
-<!-- TODO: add links to proxyit, the Delivery Tracking repo and the ComedyHub site in the table above -->
 
 ## Tech stack
 
@@ -54,5 +52,4 @@ I build and run backend systems in production: APIs, async messaging, caching an
 
 ## Get in touch
 
-Open to backend and software engineering roles (remote or international) on teams building meaningful products.
 Email: lucasedumacedo@gmail.com · LinkedIn: [/in/lucaserm](https://linkedin.com/in/lucaserm)
